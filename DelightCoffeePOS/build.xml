@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="DelightCoffeePOS" default="run" basedir=".">
+    <description>Delight Coffee POS - Java Swing JFrame</description>
+    <property name="src.dir" value="src"/>
+    <property name="build.dir" value="build/classes"/>
+    <target name="clean">
+        <delete dir="build"/>
+    </target>
+    <target name="compile">
+        <mkdir dir="${build.dir}"/>
+        <javac srcdir="${src.dir}" destdir="${build.dir}" includeantruntime="false" encoding="UTF-8"/>
+    </target>
+    <target name="run" depends="compile">
+        <java classname="delightcoffee.DelightCoffee" classpath="${build.dir}" fork="true"/>
+    </target>
+</project>
